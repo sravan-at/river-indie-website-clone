@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>River - Indie</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@900&family=Inter:wght@400;500;600&display=swap"rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #e0eff7;
+            font-family: 'Inter', Arial, sans-serif;
+            overflow-x: hidden;
+            color: #003e53;
+        }
+
+        .navbar {
+            width: 100%;
+            height: 96px;
+            position: relative;
+            border-bottom: 1px solid #9dc9da;
+        }
+
+        .nav-left {
+            position: absolute;
+            left: 1.3%;
+            top: 0;
+            height: 100%;
+            padding-top: 32px;
+        }
+
+        .nav-left a {
+            text-decoration: none;
+            color: #003e53;
+            font-size: 19px;
+            margin-right: 29px;
+        }
+
+        .nav-left a:hover {
+            color: #0785b8;
+        }
+
+        .logo {
+            position: absolute;
+            left: 50%;
+            top: 13px;
+            font-family: 'Brush Script MT', cursive;
+            font-style: italic;
+            font-weight: bold;
+            font-size: 43px;
+            color: #003e53;
+            letter-spacing: -3px;
+        }
+
+        .nav-right {
+            position: absolute;
+            right: 2%;
+            top: 32px;
+        }
+
+        .nav-right a {
+            text-decoration: none;
+            font-size: 19px;
+            color: #003e53;
+        }
+
+        .hero {
+            width: 100%;
+            position: relative;
+            padding: 43px 5.2% 0;
+        }
+
+        .hero h1 {
+            color: #0784b8;
+            font-family: 'Roboto Slab', Georgia, serif;
+            font-size: 300px;
+            font-weight: 900;
+            line-height: 0.95;
+            letter-spacing: 120px;
+            white-space: nowrap;
+        }
+
+        .hero h2 {
+            color: #0784b8;
+            font-size: 64px;
+            font-weight: 400;
+            letter-spacing: -2px;
+            margin-top: 22px;
+        }
+
+        .buttons {
+            position: relative;
+            margin-top: 40px;
+            height: 75px;
+        }
+
+        .button {
+            position: absolute;
+            top: 0;
+            padding: 20px 35px;
+            border-radius: 50px;
+            font-size: 20px;
+            text-decoration: none;
+            color: #0784b8;
+        }
+
+        .primary {
+            left: 0;
+            background: #0784b8;
+            color: white;
+        }
+
+        .secondary {
+            left: 215px;
+            border: 2px solid #0784b8;
+        }
+
+        .button:hover {
+            background: #006c9a;
+            color: white;
+        }
+
+        .hero-image {
+            width: 100%;
+            margin-top: 52px;
+            position: relative;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            padding-bottom: 50px;
+
+        }
+   
+    </style>
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <nav class="nav-left">
+            <a href="">Menu</a>
+            <a href="">Indie</a>
+            <a href="">Stores</a>
+            <a href="">Care</a>
+            <a href="">Blog</a>
+            <a href="">Shop</a>
+        </nav>
+
+        <div class="logo">River</div>
+
+        <div class="nav-right">
+            <a href="">Test Ride Indie</a>
+        </div>
+
+    </header>
+
+    <main class="hero">
+
+        <h1>INDIE</h1>
+
+        <h2>Lets you play. And work.</h2>
+
+        <div class="buttons">
+            <a href="" class="button primary"> Explore Indie </a>
+            <a href="" class="button secondary"> Book a Test Ride </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="./img/river-hero-reference.webp" alt="River Indie Image">
+        </div>
+
+    </main>
+
+</body>
+
+</html>
